@@ -1,0 +1,11 @@
+sender,subject,email_body,label,prediction,prob_legit,prob_phishing
+support@paypal.com,Verify your account,Your PayPal account has been limited. Verify your identity immediately at https://paypal.com/security to restore access.,1,1,0.06,0.94
+newsletter@trustedsite.com,Weekly update,Here is your weekly newsletter. No action is required. Enjoy the latest news and helpful tips.,0,0,0.9,0.1
+support@bankexample.com,Your account requires verification,Please login at http://bankexample.com/verify to restore access to your account.,1,1,0.2,0.8
+info@company.com,Invoice attached,Please find attached invoice for last month. Thank you for your business.,0,0,0.91,0.09
+security@alertbank.com,Action required,Your bank account is locked. Click here to unlock immediately: https://alertbank.com/unlock,1,1,0.15,0.85
+updates@serviceprovider.com,Service notice,We have updated our terms of service. No action is required.,0,0,0.92,0.08
+security@amazon.com,Security alert,We detected unusual activity on your account. Confirm your login at https://amazon-secure.com/login,1,1,0.16,0.84
+contact@workplace.com,Meeting agenda,Please review the agenda for tomorrow's meeting and let me know if you have questions.,0,0,0.8,0.2
+support@apple.com,Important update,Your Apple ID has a billing issue. Update your payment method here: https://apple.com/billing,1,1,0.46,0.54
+hr@company.com,Holiday schedule,The office will be closed next Monday for the public holiday. Have a nice long weekend!,0,0,0.89,0.11
